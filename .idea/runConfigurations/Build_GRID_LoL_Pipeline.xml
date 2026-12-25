@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Build GRID LoL Pipeline" type="PythonConfigurationType" factoryName="Python">
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/pipeline/build_scriptbreak_data.py" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <envs>
+      <env name="STL_DATA_DIR" value="../stl-hackathon-2026-grid-starter" />
+    </envs>
+    <method v="2" />
+  </configuration>
+</component>
